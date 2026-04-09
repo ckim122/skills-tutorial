@@ -1,7 +1,7 @@
-# Skill: Team Engineering Standards
-
-**Description:** Defines our team's engineering standards for Next.js and TypeScript. Focuses on minimal dependency bloat, consistent analytics, and predictable error handling.
-
+---
+name: Team Engineering Standards
+description: Defines our team's engineering standards for Next.js and TypeScript. Focuses on minimal dependency bloat, consistent analytics, and predictable error handling.
+---
 ## Tech Stack Context
 - **Framework:** Next.js (App Router preferred)
 - **Language:** TypeScript (Strict mode)
